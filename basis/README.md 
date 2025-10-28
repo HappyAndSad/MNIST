@@ -1,0 +1,22 @@
+
+# MNIST 学习项目
+
+
+project_root/
+├── configs/               # 配置文件
+│   └── model_config.yaml  # 超参数、路径等配置
+├── data/                  # 数据相关
+│   ├── raw/               # 原始数据
+│   ├── processed/         # 预处理后的数据
+│   └── dataloader.py      # 数据加载与预处理模块
+├── models/                # 模型定义
+│   ├── nn_model.py        # 神经网络类定义
+│   ├── utils.py          # 工具函数（如损失、指标）
+│   └── utils.py
+├── experiments/           # 实验记录
+│   ├── logs/              # 训练日志（TensorBoard/PyTorch Lightning）
+│   └── checkpoints/       # 模型权重保存
+├── train.py               # 主训练脚本
+├── eval.py                # 模型评估脚本
+├── requirements.txt       # 依赖库列表
+└── README.md              # 项目说明
